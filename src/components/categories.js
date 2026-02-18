@@ -7,7 +7,7 @@ import {
   StyleSheet,
 } from "react-native";
 import React from "react";
-import { useNavigation } from "@react-navigation/native"; // Import navigation
+import { useNavigation } from "@react-navigation/native";
 import {
   widthPercentageToDP as wp,
   heightPercentageToDP as hp,
@@ -19,7 +19,7 @@ export default function Categories({
   activeCategory,
   handleChangeCategory,
 }) {
-  const navigation = useNavigation(); // Use navigation
+  const navigation = useNavigation();
 
   return (
     <Animated.View entering={FadeInDown.duration(500).springify()}>
@@ -28,9 +28,8 @@ export default function Categories({
         showsHorizontalScrollIndicator={false}
         contentContainerStyle={styles.scrollContainer}
       >
-        {/* Add "My Food" category */}
         <TouchableOpacity
-          onPress={() => navigation.navigate("MyArticles")} // Navigate to "MyFood" screen
+          onPress={() => navigation.navigate("MyArticles")}
           style={styles.categoryContainer}
         >
           <View style={[styles.imageContainer, styles.myFoodButton]}>
@@ -42,7 +41,7 @@ export default function Categories({
           <Text style={styles.categoryText}>My News</Text>
         </TouchableOpacity>
         <TouchableOpacity
-          onPress={() => navigation.navigate("FavoriteScreen")} // Navigate to "MyFood" screen
+          onPress={() => navigation.navigate("FavoriteScreen")}
           style={styles.categoryContainer}
         >
           <View style={[styles.imageContainer, styles.myFoodButton]}>
@@ -108,7 +107,6 @@ const styles = StyleSheet.create({
     color: "#52525B",
     marginTop: hp(0.5),
   },
-  // Styles for "My Food" category
   myFoodButton: {
     backgroundColor: "#6439FF",
     justifyContent: "center",

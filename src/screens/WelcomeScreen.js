@@ -33,7 +33,6 @@ export default function WelcomeScreen() {
     <View style={styles.container}>
       <StatusBar style="light" />
 
-      {/* logo image with rings */}
       <Animated.View style={[styles.ring, { padding: ring2padding }]}>
         <Animated.View style={[styles.ring, { padding: ring1padding }]}>
           <Image
@@ -43,7 +42,6 @@ export default function WelcomeScreen() {
         </Animated.View>
       </Animated.View>
 
-      {/* title and punchline */}
       <View style={styles.textContainer}>
         <Text style={styles.title}>WHATS GOING ON!</Text>
         <Text style={styles.subtitle}>your latest news app</Text>
@@ -57,11 +55,11 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: "center",
     alignItems: "center",
-    backgroundColor: "#6439FF", // amber-500
+    backgroundColor: "#6439FF",
   },
   ring: {
-    backgroundColor: "rgba(255, 255, 255, 0.2)", // white/20
-    borderRadius: 9999, // full rounded
+    backgroundColor: "rgba(255, 255, 255, 0.2)",
+    borderRadius: 9999,
   },
   logo: {
     width: 250,
@@ -75,13 +73,13 @@ const styles = StyleSheet.create({
   title: {
     fontSize: hp(5),
     fontWeight: "bold",
-    color: "#FFFFFF", // white
-    letterSpacing: 3, // tracking-widest
+    color: "#FFFFFF",
+    letterSpacing: 3,
   },
   subtitle: {
     fontSize: hp(2),
     fontWeight: "500",
-    color: "#FFFFFF", // white
-    letterSpacing: 3, // tracking-widest
+    color: "#FFFFFF",
+    letterSpacing: 3,
   },
 });

@@ -1,4 +1,3 @@
-
 import { View, Text, ScrollView, Image, StyleSheet } from "react-native";
 import React, { useState } from "react";
 import { StatusBar } from "expo-status-bar";
@@ -12,7 +11,6 @@ import Articles from "../components/articles";
 export default function HomeScreen() {
   const [activeCategory, setActiveCategory] = useState("Technology");
 
-  // Hardcoded categories for news
   const [categories, setCategories] = useState([
     {
       idCategory: "1",
@@ -46,7 +44,6 @@ export default function HomeScreen() {
     },
   ]);
 
-  // Keep all articles in state (unfiltered list)
   const [allArticles, setAllArticles] = useState([
     {
       idArticle: "1",
@@ -82,7 +79,7 @@ export default function HomeScreen() {
       idArticle: "4",
       title: "New Marvel Movie Breaks Records",
       description:
-        "Marvel’s latest release has broken box office records worldwide.",
+        "Marvel's latest release has broken box office records worldwide.",
       thumbnail:
         "https://plus.unsplash.com/premium_photo-1682124853113-d1aad6ae96ef?q=80&w=2063&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       category: "Entertainment",
@@ -131,7 +128,7 @@ export default function HomeScreen() {
       description: "AI is changing the way we interact with technology and improving our lives.",
       thumbnail: "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Technology",
-      idCategory: "1"
+      idCategory: "1",
     },
     {
       idArticle: "10",
@@ -139,7 +136,7 @@ export default function HomeScreen() {
       description: "Telemedicine is transforming patient care by providing remote consultations and healthcare services.",
       thumbnail: "https://images.pexels.com/photos/4054171/pexels-photo-4054171.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Health",
-      idCategory: "5"
+      idCategory: "5",
     },
     {
       idArticle: "11",
@@ -147,7 +144,7 @@ export default function HomeScreen() {
       description: "Raising awareness about mental health issues is crucial for fostering a supportive community.",
       thumbnail: "https://images.pexels.com/photos/4506145/pexels-photo-4506145.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Health",
-      idCategory: "5"
+      idCategory: "5",
     },
     {
       idArticle: "12",
@@ -155,7 +152,7 @@ export default function HomeScreen() {
       description: "Nutrition plays a vital role in maintaining health and preventing diseases.",
       thumbnail: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Health",
-      idCategory: "5"
+      idCategory: "5",
     },
     {
       idArticle: "13",
@@ -163,7 +160,7 @@ export default function HomeScreen() {
       description: "Explore the latest fitness trends that are shaping the way we exercise.",
       thumbnail: "https://images.pexels.com/photos/3821628/pexels-photo-3821628.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Health",
-      idCategory: "5"
+      idCategory: "5",
     },
     {
       idArticle: "14",
@@ -171,7 +168,7 @@ export default function HomeScreen() {
       description: "Personalized medicine is revolutionizing healthcare by tailoring treatments to individual patients.",
       thumbnail: "https://images.pexels.com/photos/4153351/pexels-photo-4153351.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Health",
-      idCategory: "5"
+      idCategory: "5",
     },
     {
       idArticle: "15",
@@ -179,7 +176,7 @@ export default function HomeScreen() {
       description: "Streaming services are reshaping how we consume entertainment, offering diverse content at our fingertips.",
       thumbnail: "https://images.pexels.com/photos/1454635/pexels-photo-1454635.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Entertainment",
-      idCategory: "4"
+      idCategory: "4",
     },
     {
       idArticle: "16",
@@ -187,7 +184,7 @@ export default function HomeScreen() {
       description: "Virtual reality is changing the gaming landscape, offering immersive experiences like never before.",
       thumbnail: "https://images.pexels.com/photos/5480263/pexels-photo-5480263.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Entertainment",
-      idCategory: "4"
+      idCategory: "4",
     },
     {
       idArticle: "17",
@@ -195,7 +192,7 @@ export default function HomeScreen() {
       description: "Social media platforms are becoming a significant source of entertainment, influencing trends and artists.",
       thumbnail: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Entertainment",
-      idCategory: "4"
+      idCategory: "4",
     },
     {
       idArticle: "18",
@@ -203,7 +200,7 @@ export default function HomeScreen() {
       description: "Discover the intricate process of film production and what goes on behind the camera.",
       thumbnail: "https://images.pexels.com/photos/3823606/pexels-photo-3823606.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Entertainment",
-      idCategory: "4"
+      idCategory: "4",
     },
     {
       idArticle: "19",
@@ -211,7 +208,7 @@ export default function HomeScreen() {
       description: "Explore the emerging music trends that are shaping the industry and artists.",
       thumbnail: "https://images.pexels.com/photos/5061850/pexels-photo-5061850.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Entertainment",
-      idCategory: "4"
+      idCategory: "4",
     },
     {
       idArticle: "20",
@@ -219,7 +216,7 @@ export default function HomeScreen() {
       description: "E-commerce continues to evolve, offering new opportunities for businesses and consumers alike.",
       thumbnail: "https://images.pexels.com/photos/5082825/pexels-photo-5082825.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Business",
-      idCategory: "3"
+      idCategory: "3",
     },
     {
       idArticle: "21",
@@ -227,7 +224,7 @@ export default function HomeScreen() {
       description: "Remote work has become a standard practice, changing the dynamics of the workplace.",
       thumbnail: "https://images.pexels.com/photos/3184336/pexels-photo-3184336.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Business",
-      idCategory: "3"
+      idCategory: "3",
     },
     {
       idArticle: "22",
@@ -235,7 +232,7 @@ export default function HomeScreen() {
       description: "Businesses are increasingly adopting sustainable practices to meet consumer demand and reduce their environmental impact.",
       thumbnail: "https://images.pexels.com/photos/3055791/pexels-photo-3055791.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Business",
-      idCategory: "3"
+      idCategory: "3",
     },
     {
       idArticle: "23",
@@ -243,7 +240,7 @@ export default function HomeScreen() {
       description: "Artificial intelligence is revolutionizing business operations, improving efficiency and decision-making.",
       thumbnail: "https://images.pexels.com/photos/3861990/pexels-photo-3861990.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Business",
-      idCategory: "3"
+      idCategory: "3",
     },
     {
       idArticle: "24",
@@ -251,7 +248,7 @@ export default function HomeScreen() {
       description: "The digital era has opened new avenues for entrepreneurs, fostering innovation and growth.",
       thumbnail: "https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Business",
-      idCategory: "3"
+      idCategory: "3",
     },
     {
       idArticle: "25",
@@ -259,7 +256,7 @@ export default function HomeScreen() {
       description: "Esports has gained massive popularity, becoming a legitimate form of competition and entertainment.",
       thumbnail: "https://images.pexels.com/photos/3396213/pexels-photo-3396213.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Sports",
-      idCategory: "2"
+      idCategory: "2",
     },
     {
       idArticle: "26",
@@ -267,7 +264,7 @@ export default function HomeScreen() {
       description: "Technology is transforming sports training, providing athletes with advanced tools for performance improvement.",
       thumbnail: "https://images.pexels.com/photos/3378655/pexels-photo-3378655.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Sports",
-      idCategory: "2"
+      idCategory: "2",
     },
     {
       idArticle: "27",
@@ -275,7 +272,7 @@ export default function HomeScreen() {
       description: "Women athletes are making significant strides in various sports, breaking barriers and inspiring future generations.",
       thumbnail: "https://images.pexels.com/photos/3761534/pexels-photo-3761534.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Sports",
-      idCategory: "2"
+      idCategory: "2",
     },
     {
       idArticle: "28",
@@ -283,7 +280,7 @@ export default function HomeScreen() {
       description: "Upcoming major sports events promise thrilling competitions and unforgettable moments.",
       thumbnail: "https://images.pexels.com/photos/3099493/pexels-photo-3099493.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Sports",
-      idCategory: "2"
+      idCategory: "2",
     },
     {
       idArticle: "29",
@@ -291,15 +288,14 @@ export default function HomeScreen() {
       description: "Technology is enhancing sports analytics, providing teams with valuable insights to improve performance.",
       thumbnail: "https://images.pexels.com/photos/1074043/pexels-photo-1074043.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       category: "Sports",
-      idCategory: "2"
-    }
+      idCategory: "2",
+    },
   ]);
 
   const handleChangeCategory = (category) => {
     setActiveCategory(category);
   };
 
-  // Filter articles by active category during rendering
   const filteredArticles = allArticles.filter(
     (article) => article.category === activeCategory
   );
@@ -328,12 +324,16 @@ export default function HomeScreen() {
         </View>
 
         <View testID="categoryList">
-        
+          <Categories
+            categories={categories}
+            activeCategory={activeCategory}
+            onChangeCategory={handleChangeCategory}
+          />
         </View>
 
         <View testID="articleList">
-         
-          </View>
+          <Articles articles={filteredArticles} categories={categories} />
+        </View>
       </ScrollView>
     </View>
   );
@@ -342,14 +342,14 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#FFFFFF", // white
+    backgroundColor: "#FFFFFF",
   },
   scrollContainer: {
     paddingBottom: 50,
-    paddingTop: hp(14), // pt-14 equivalent
+    paddingTop: hp(14),
   },
   headerContainer: {
-    marginHorizontal: wp(4), // mx-4 equivalent
+    marginHorizontal: wp(4),
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
@@ -362,29 +362,29 @@ const styles = StyleSheet.create({
   },
   greetingText: {
     fontSize: hp(1.7),
-    color: "#52525B", // neutral-600
-    fontWeight: "600", // font-semibold
-    backgroundColor: "#F3F4F6", // gray-100
-    paddingHorizontal: wp(2), // px-2
-    paddingVertical: hp(0.5), // py-1
-    borderRadius: 9999, // full rounded
+    color: "#52525B",
+    fontWeight: "600",
+    backgroundColor: "#F3F4F6",
+    paddingHorizontal: wp(2),
+    paddingVertical: hp(0.5),
+    borderRadius: 9999,
     textAlign: "center",
   },
   titleContainer: {
-    marginHorizontal: wp(4), // mx-4
-    marginBottom: hp(2), // mb-2
+    marginHorizontal: wp(4),
+    marginBottom: hp(2),
   },
   title: {
     fontSize: hp(3.8),
-    fontWeight: "600", // font-semibold
-    color: "#52525B", // neutral-600
+    fontWeight: "600",
+    color: "#52525B",
   },
   subtitle: {
     fontSize: hp(3.8),
-    fontWeight: "600", // font-semibold
-    color: "#52525B", // neutral-600
+    fontWeight: "600",
+    color: "#52525B",
   },
   highlight: {
-    color: "#F59E0B", // amber-400
+    color: "#F59E0B",
   },
 });
